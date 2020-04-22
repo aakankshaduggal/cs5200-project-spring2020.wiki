@@ -4,7 +4,7 @@ Bike Sharing is the modern approach for traditional bike rentals that eradicates
 
 ### Dataset
 
-The dataset has been taken from [https://www.kaggle.com/yingwurenjian/chicago-divvy-bicycle-sharing-data#data.csv](Kaggle). This dataset has been shared by Divvy. There are a total of 23 columns in this dataset:
+The dataset has been taken from [Kaggle](https://www.kaggle.com/yingwurenjian/chicago-divvy-bicycle-sharing-data#data.csv). This dataset has been shared by Divvy. There are a total of 23 columns in this dataset:
 
 1. trip_id : ID attached to each trip taken
 1. year : year
