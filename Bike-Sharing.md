@@ -31,7 +31,7 @@ The dataset has been taken from [Kaggle](https://www.kaggle.com/yingwurenjian/ch
 1. longitude_end
 1. dpcapacity_end : number of total docks at each station
 
-
+> Check the [Data Model](https://github.com/aakankshaduggal/cs5200-project-spring2020/wiki/Data-Model) Page for further understanding of the data.
 
 
 
