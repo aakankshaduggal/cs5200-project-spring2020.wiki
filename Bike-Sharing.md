@@ -2,31 +2,35 @@ Bike Sharing is the modern approach for traditional bike rentals that eradicates
 
 
 
+### Dataset
+
+The dataset has been taken from [https://www.kaggle.com/yingwurenjian/chicago-divvy-bicycle-sharing-data#data.csv](Kaggle). This dataset has been shared by Divvy. There are a total of 23 columns in this dataset:
+
+1. trip_id : ID attached to each trip taken
+1. year : year
+1. month : month
+1. week : week No.
+1. day
+1. hour
+1. usertype : "Customer" is a rider who purchased a 24-Hour Pass;
+1.  "Subscriber" is a rider who has a Subscription Plan - Monthly / Yearly / Quarterly
+1. gender
+1. start time : day and time trip started, in CST
+1. stop time : day and time trip ended, in CST
+1. trip duration : time of trip in minutes
+1. temperature
+1. events
+1. from_station_id : ID of station where trip originated
+1. from_station_name : name of station where trip terminated 
+1. latitude_start : station latitude
+1. longitude_start : station longitude
+1. dpcapacity_start : number of total docks at each station
+1. to_station_id
+1. to_station_name
+1. latitude_end
+1. longitude_end
+1. dpcapacity_end : number of total docks at each station
 
 
-
-
-
-
-
-
-
-
-
-
-
-# Please check the Link below 
-
-[Project Google Doc](https://docs.google.com/document/d/1OfOlq_cJHRGZqu-f5YkQQisS3JNQDMHxzab0DhfH_Lc/edit?usp=sharing)
-
-Users are the members that use the Bike sharing application. Users have attributes id, gender, phoneNumber and user type ( subscriber or user). 
-
-Trips are recorded when users make trips. as Users can take many trips , it is a many to one relationship between user and trip. Trips have attributes id, start_time, stop-time, trip_duration, user, from_station, to_station, cost_of_trip. As the trips are made from one station to another station, the trips are created with the from and to station id's information. As Many trips can exits between stations, the relationship between station and Trips is many to one relationship.
-
-Stations is a domain object object which contains attributes id, name, latitude, longitude, dpcapacity( no of bikes in the station) 
-
-Payments is a domain object which contains attributes id, mode of payment(Cash/Debit/Credit/Paypal). A trip can be paid by any listed modes of payment. So the relationship between Trips and Payment is many to many. 
-
-Reified the many to many relationship between trip and payment by cost of trip and it contains attributes id, trip, payment, amount($). 
 
 
