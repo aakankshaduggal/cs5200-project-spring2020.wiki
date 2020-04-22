@@ -1,3 +1,20 @@
+Bike Sharing is the modern approach for traditional bike rentals that eradicates the entire process. From the membership, picking up the bike, dropping and rental everything is monitored using the application. This is  a very simple way of renting a bike where the user can pick up the bike from the nearest dock and can drop it to any other available location across the city. There are more than 500 bike sharing apps around the world and own thousands of bikes. This not only allows one to get affordable bikes, but also has a major role in reducing the traffic and keeping the environment safe. Besides being so user and nature friendly, the features of the dataset for bike sharing systems are very interesting to research on. Contrary to the transport services like the local trains or buses, the time taken from destination 1 to 2 is explicitly recorded by these systems. This special quality of the bike sharing systems turns it into a Virtual Sensor Network that can be further used in monitoring the mobility across the city. Also, many important events can be detected using this data.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Please check the Link below 
 
 [Project Google Doc](https://docs.google.com/document/d/1OfOlq_cJHRGZqu-f5YkQQisS3JNQDMHxzab0DhfH_Lc/edit?usp=sharing)
